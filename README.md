@@ -1,0 +1,2 @@
+# Stock-Market-Investing-Course-for-Passive-Income
+If you're new to investing and want to grow your wealth steadily, stock market technical analysis for beginners is an essential skill that can help you make informed decisions and minimize risks. This approach involves studying price charts, trends, and patterns to predict future market movements, allowing you to identify potential buying and sell
